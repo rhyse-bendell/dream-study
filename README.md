@@ -8,15 +8,17 @@ Download `index.html` and open it in a modern browser, or serve the repository r
 
 For mobile access via GitHub Pages, open repository Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save. The expected URL after deployment is https://rhyse-bendell.github.io/dream-study/.
 
-## Daily procedure
+## Daily procedure (survey-first UI v1.1; protocol v1.0 unchanged)
 
 1. Choose participant R or J and the date the sleep session began.
 2. Complete Before bed; save the entry.
-3. On waking, independently record recall and any narrative before discussing dreams or reviewing footage. Complete Morning report and save.
-4. Append optional observations, camera events, experiments and reflections as separate notes. Describe observable behavior rather than infer sleep stage.
+3. On waking, independently dictate any dream narrative in your private study chat before discussing dreams or reviewing footage. Complete Morning survey and save, including on nights with no recall.
+4. Use Copy note header for ChatGPT to attach the selected night ID, participant and report timestamp to dictated narratives, camera observations, experiments and reflections. Optional in-app text fields remain available; do not enter narratives twice. Describe observable behavior rather than infer sleep stage. The daily progress indicators count saved core answers; structured supplementary questions are expanded by default. Morning opens by default before noon, evening afterward.
 5. Export a full JSON backup regularly; use CSVs for analysis and Copy for ChatGPT for discussion.
 
 Unknown, not applicable, zero and unrecorded are distinct. No recalled experience does not establish absence of dreaming. The custom dream questionnaire is exploratory, not a validated scale. Keep the protocol version stable during collection and document changes.
+
+The UI update preserves the original questionnaire fields, scoring anchors, protocol version, storage key and export schema. Chat notes are not synchronized automatically; export or preserve them privately for later linkage by night ID and participant.
 
 ## Privacy and storage
 
