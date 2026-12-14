@@ -1,0 +1,18 @@
+# Private study data — keep outside this public repository
+*.json
+*.csv
+*.jsonl
+*.xlsx
+*.m4a
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.webm
+*.zip
+/backups/
+/data/
+/recordings/
+/transcripts/
+/notes/
+.env*
